@@ -1,0 +1,91 @@
+body{
+  background:#ff6fa5;
+  text-align:center;
+  font-family:Arial;
+}
+
+#gameBox{margin-top:140px;}
+
+button{
+  padding:14px 32px;
+  border-radius:25px;
+  border:none;
+  font-size:18px;
+  cursor:pointer;
+  background: transparent;
+}
+
+/* YES button */
+#yesBtn{
+  background:#ff2f7d;
+  color:white;
+  box-shadow:0 0 15px rgba(255,47,125,.7);
+}
+
+/* NO button */
+#noBtn{
+  background:#eee;
+  color:#333;
+}
+.hidden{display:none;}
+
+#showBox{
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+}
+
+.frame{
+  position:relative;
+  width:300px;
+}
+
+.mainImage{
+  width:100%;
+  border-radius:12px;
+}
+
+/* video tiles */
+.tile{
+  position:absolute;
+  width:45px;
+  height:45px;
+  object-fit:cover;
+  border-radius:6px;
+}
+
+/* spacing */
+.t1{top:-55px;left:0;}
+.t2{top:-55px;left:50px;}
+.t3{top:-55px;left:100px;}
+.t4{top:-55px;left:150px;}
+.t5{top:-55px;left:200px;}
+.t6{top:-55px;right:0;}
+
+.b1{bottom:-55px;left:0;}
+.b2{bottom:-55px;left:50px;}
+.b3{bottom:-55px;left:100px;}
+.b4{bottom:-55px;left:150px;}
+.b5{bottom:-55px;left:200px;}
+.b6{bottom:-55px;right:0;}
+
+.l1{left:-55px;top:0;}
+.l2{left:-55px;top:50px;}
+.l3{left:-55px;top:100px;}
+.l4{left:-55px;top:150px;}
+.l5{left:-55px;top:200px;}
+.l6{left:-55px;bottom:0;}
+
+.r1{right:-55px;top:0;}
+.r2{right:-55px;top:50px;}
+.r3{right:-55px;top:100px;}
+.r4{right:-55px;top:150px;}
+.r5{right:-55px;top:200px;}
+.r6{right:-55px;bottom:0;}
+
+.frame{
+  width:80vw;
+  max-width:320px;
+}
+
